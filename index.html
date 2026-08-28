@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Shori Yu | Curriculum Vitae</title>
+    <title>Shori Yu | Software Engineer</title>
 
     <!-- Prevent theme flicker before DOM paint -->
     <script>
@@ -16,19 +16,19 @@
         })();
     </script>
 
-    <!-- Google Fonts: Inter & Libre Baskerville -->
+    <!-- Google Fonts: Inter & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Baskerville:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
         crossorigin="anonymous">
 
     <style>
         /* ==========================================================================
-       Design Tokens & Theme Variables
-       ========================================================================== */
+           Design Tokens & Theme Variables
+           ========================================================================== */
         :root {
             --bg: #ffffff;
             --bg-surface: #f8fafc;
@@ -37,7 +37,6 @@
             --border: #e2e8f0;
             --accent: #0284c7;
             --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-            --font-serif: 'Libre Baskerville', Georgia, serif;
             --font-mono: 'JetBrains Mono', monospace;
         }
 
@@ -51,8 +50,8 @@
         }
 
         /* ==========================================================================
-       Reset & Base Styles
-       ========================================================================== */
+           Reset & Base Styles
+           ========================================================================== */
         *,
         *::before,
         *::after {
@@ -91,11 +90,11 @@
         }
 
         /* ==========================================================================
-       Navbar
-       ========================================================================== */
+           Navbar
+           ========================================================================== */
         .site-nav {
             border-bottom: 1px solid var(--border);
-            padding: 1rem 0;
+            padding: 0.85rem 0;
         }
 
         .nav-wrapper {
@@ -110,15 +109,48 @@
             letter-spacing: -0.02em;
         }
 
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .btn-cv-header {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.35rem;
+            height: 34px;
+            padding: 0 0.75rem;
+            font-size: 0.82rem;
+            font-weight: 500;
+            font-family: var(--font-mono);
+            color: var(--text-muted);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            background-color: var(--bg-surface);
+            transition: all 0.2s ease;
+        }
+
+        .btn-cv-header:hover {
+            color: var(--text-main);
+            border-color: var(--text-muted);
+        }
+
         .theme-toggle {
             background: none;
             border: 1px solid var(--border);
             color: var(--text-muted);
             cursor: pointer;
-            padding: 0.4rem 0.65rem;
+            width: 34px;
+            height: 34px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
             border-radius: 6px;
             font-size: 0.9rem;
             transition: all 0.2s ease;
+            padding: 0;
         }
 
         .theme-toggle:hover {
@@ -127,60 +159,76 @@
         }
 
         /* ==========================================================================
-       Profile Section
-       ========================================================================== */
+           Hero Profile & Bio (Unified Left Alignment)
+           ========================================================================== */
         .profile-hero {
-            text-align: center;
-            padding: 2.5rem 0 2rem;
+            padding: 3rem 0 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .profile-header-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 1rem;
         }
 
         .profile-name {
-            font-size: 1.85rem;
+            font-size: 2rem;
             font-weight: 700;
             letter-spacing: -0.03em;
-            margin-bottom: 0.25rem;
-        }
-
-        .profile-title {
-            font-family: var(--font-serif);
-            font-style: italic;
-            color: var(--text-muted);
-            font-size: 1rem;
-            margin-bottom: 1rem;
+            color: var(--text-main);
+            line-height: 1.1;
         }
 
         .profile-links {
             display: flex;
-            justify-content: center;
-            gap: 1.25rem;
+            align-items: center;
+            gap: 1rem;
             font-size: 1.25rem;
             color: var(--text-muted);
         }
 
+        .profile-bio {
+            max-width: 660px;
+            font-size: 0.98rem;
+            line-height: 1.65;
+            color: var(--text-muted);
+        }
+
+        .profile-bio strong {
+            color: var(--text-main);
+            font-weight: 600;
+        }
+
         /* ==========================================================================
-       CV Grid & Section Layout
-       ========================================================================== */
+           CV Grid & Section Layout
+           ========================================================================== */
         .cv-grid {
             display: grid;
             grid-template-columns: 1fr;
             gap: 2.5rem;
+            margin-top: 1rem;
             margin-bottom: 3.5rem;
         }
 
         @media (min-width: 680px) {
             .cv-grid {
                 grid-template-columns: 1fr 1fr;
-                gap: 3rem;
+                gap: 3.5rem;
             }
         }
 
         .section-title {
-            font-size: 0.85rem;
+            font-size: 0.82rem;
             font-weight: 600;
             text-transform: uppercase;
             letter-spacing: 0.08em;
             color: var(--text-muted);
-            margin-bottom: 0.75rem;
+            margin-bottom: 0.6rem;
         }
 
         .section-rule {
@@ -236,8 +284,8 @@
         }
 
         /* ==========================================================================
-       Footer
-       ========================================================================== */
+           Footer
+           ========================================================================== */
         .site-footer {
             margin-top: auto;
             border-top: 1px solid var(--border);
@@ -256,26 +304,46 @@
     <header class="site-nav">
         <div class="container nav-wrapper">
             <a href="./index.html" class="nav-brand">lishpr</a>
-            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light theme">
-                <i class="fa-solid fa-moon" id="themeIcon"></i>
-            </button>
+
+            <div class="nav-actions">
+                <a href="resume.pdf" class="btn-cv-header" target="_blank" rel="noopener">
+                    <i class="fa-solid fa-file-pdf fa-fw"></i> CV
+                </a>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light theme">
+                    <i class="fa-solid fa-moon fa-fw" id="themeIcon"></i>
+                </button>
+            </div>
         </div>
     </header>
 
     <!-- Main Content -->
     <main class="container">
-        <!-- Header Profile -->
+        <!-- Unified Left-Aligned Profile Header -->
         <header class="profile-hero">
-            <h1 class="profile-name">Shori Yu</h1>
-            <p class="profile-title">Software Engineer</p>
-            <div class="profile-links">
-                <a href="https://github.com/lishpr" target="_blank" rel="noopener" aria-label="GitHub Profile">
-                    <i class="fa-brands fa-github"></i>
-                </a>
-                <a href="https://www.linkedin.com/in/shoriyu" target="_blank" rel="noopener"
-                    aria-label="LinkedIn Profile">
-                    <i class="fa-brands fa-linkedin"></i>
-                </a>
+            <div class="profile-header-row">
+                <h1 class="profile-name">Shori Yu</h1>
+                <div class="profile-links">
+                    <a href="https://github.com/lishpr" target="_blank" rel="noopener" aria-label="GitHub Profile"
+                        title="GitHub">
+                        <i class="fa-brands fa-github fa-fw"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/shoriyu" target="_blank" rel="noopener"
+                        aria-label="LinkedIn Profile" title="LinkedIn">
+                        <i class="fa-brands fa-linkedin fa-fw"></i>
+                    </a>
+                    <a href="#" id="email-link" aria-label="Email" title="Email">
+                        <i class="fa-solid fa-envelope fa-fw"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Crisp, Flowing Bio -->
+            <div class="profile-bio">
+                <p>
+                    I build large-scale cloud infrastructure and developer platforms. <br> 
+                    Most recently at Robinhood, I focus on Kubernetes fleet lifecycle, architecting the systems that
+                    provisioned and scaled our EKS fleet across AWS.
+                </p>
             </div>
         </header>
 
@@ -292,16 +360,16 @@
                         <div>
                             <div class="entry-role">Software Engineer</div>
                             <div class="entry-org">Robinhood, <span class="entry-location">Bellevue, WA</span></div>
-                            <div class="entry-meta">Sep 2022 - Present</div>
+                            <div class="entry-meta">Sep 2022 – Present</div>
                         </div>
                     </article>
 
                     <article class="entry-card">
-                        <img src="images/firms/tencent.png" alt="Tencent logo" class="entry-logo">
+                        <img src="images/firms/tencent.svg" alt="Tencent logo" class="entry-logo">
                         <div>
                             <div class="entry-role">Software Engineer Intern</div>
                             <div class="entry-org">Tencent, <span class="entry-location">Shenzhen, China</span></div>
-                            <div class="entry-meta">2021</div>
+                            <div class="entry-meta">May 2021 – Aug 2021</div>
                         </div>
                     </article>
                 </div>
@@ -344,15 +412,24 @@
         </div>
     </footer>
 
-    <!-- Theme Toggle Controller -->
+    <!-- Interactive Scripts -->
     <script>
+        // Email Anti-Scrape Handler
+        document.getElementById('email-link').addEventListener('click', function (e) {
+            const user = 'kdu.julien';
+            const domain = 'gmail.com';
+            window.location.href = `mailto:${user}@${domain}`;
+            e.preventDefault();
+        });
+
+        // Theme Toggle Controller & System Listener
         const toggleBtn = document.getElementById('themeToggle');
         const icon = document.getElementById('themeIcon');
         const root = document.documentElement;
 
         function syncIcon() {
             const isDark = root.getAttribute('data-theme') === 'dark';
-            icon.className = isDark ? 'fa-solid fa-sun' : 'fa-solid fa-moon';
+            icon.className = isDark ? 'fa-solid fa-sun fa-fw' : 'fa-solid fa-moon fa-fw';
         }
 
         toggleBtn.addEventListener('click', () => {
@@ -360,6 +437,13 @@
             root.setAttribute('data-theme', nextTheme);
             localStorage.setItem('theme', nextTheme);
             syncIcon();
+        });
+
+        window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => {
+            if (!localStorage.getItem('theme')) {
+                root.setAttribute('data-theme', e.matches ? 'dark' : 'light');
+                syncIcon();
+            }
         });
 
         syncIcon();
