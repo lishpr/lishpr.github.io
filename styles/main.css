@@ -6,7 +6,7 @@
     --text-muted: #706b61;
     --rule: #e0d9cb;
     --accent: #7a2e1d;
-    --font-serif: "Source Serif 4", Georgia, serif;
+    --font-serif: "Source Serif 4", "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif;
     --font-mono: "IBM Plex Mono", monospace;
 }
 
@@ -38,9 +38,9 @@ body {
     font-family: var(--font-serif);
     font-optical-sizing: auto;
     font-size: 16px;
-    line-height: 1.68;
+    line-height: 1.7;
+    text-autospace: normal;
     -webkit-font-smoothing: antialiased;
-    transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 a {
@@ -305,6 +305,42 @@ a {
 
 .essay-prose {
     max-width: 92ch;
+    position: relative;
+}
+
+.essay-prose.is-collapsed {
+    max-height: 20rem; /* 大约显示开头 3-4 行，可按需调整 */
+    overflow: hidden;
+}
+
+.essay-prose.is-collapsed::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 4rem;
+    background: linear-gradient(to bottom, transparent, var(--bg));
+    pointer-events: none;
+}
+
+/* 展开/收起按钮：保持与全站一致的 Mono 极简风格 */
+.fold-btn {
+    justify-self: start;
+    background: none;
+    border: none;
+    border-bottom: 1px solid var(--rule);
+    padding: 0.25rem 0;
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    cursor: pointer;
+    transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.fold-btn:hover {
+    color: var(--accent);
+    border-color: var(--accent);
 }
 
 .essay-prose p {

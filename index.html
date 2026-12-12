@@ -15,7 +15,6 @@
         })();
     </script>
 
-    <!-- Unified Serif (Source Serif 4) + Mono (IBM Plex Mono) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -23,7 +22,11 @@
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
         crossorigin="anonymous">
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Serif+SC:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="styles/main.css">
 </head>
 
@@ -81,6 +84,7 @@
             <div class="side-block">
                 <h2 class="side-heading">Education</h2>
 
+
                 <div class="side-item">
                     <img src="images/uicons/newucsd.jpg" alt="UC San Diego logo" class="side-logo">
                     <div class="side-info">
@@ -116,17 +120,17 @@
                     handful of racket sports for fun.
                 </p>
             </section>
-
+            
 
             <!-- Full Post 1 -->
             <article class="essay" id="post-lifecycle-reliability">
                 <header class="essay-header">
                     <div class="essay-meta">2026-12-11 · Engineering</div>
-                    <h2 class="essay-title">Taking a Stab at the Oracle Problem</h2>
+                    <h2 class="essay-title">Taking a Stab at the Oracle Problem for Reliability</h2>
                 </header>
 
                 <div class="essay-grid">
-                    <div class="essay-prose">
+                    <div class="essay-prose is-collapsed">
                         <p>
                             The failures of distributed systems stems from the interaction between components.
                             Engineers, in general, write great tests on individual components, but the system as a
@@ -138,7 +142,8 @@
                             Therefore, a systematic approach to detect the failures of the system as a whole would be
                             valuable. For most businesses, this is an issue easier said than done, because we lack
                             monitorable business requirements: we may monitor health and traffic, but nothing dictates
-                            the system's <i>correctness</i>. In many cases, infrastructure teams (myself included) build
+                            the system&rsquo;s <i>correctness</i>. In many cases, infrastructure teams (myself included)
+                            build
                             grand observability systems that are skeletons, lacking the flesh of actual business
                             requirements.
                         </p>
@@ -151,7 +156,8 @@
                             correctly as a whole with time passing.
                         </p>
                         <p>
-                            A methodology to find the oracle that define the system's correctness over time is crucial.
+                            A methodology to find the oracle that define the system&rsquo;s correctness over time is
+                            crucial.
                             To achieve that, instead of services, it should examine user workflows that cross service
                             boundaries. And the resulting oracle should be granular, so that it can be turned into
                             checks in code effectively. And it should be derived directly from code and be
@@ -175,6 +181,8 @@
                         </p>
 
                     </div>
+
+                    <button class="fold-btn" type="button" aria-expanded="false">Read full article ↓</button>
                 </div>
             </article>
 
@@ -186,9 +194,9 @@
                 </header>
 
                 <div class="essay-grid">
-                    <div class="essay-prose">
+                    <div class="essay-prose is-collapsed">
                         <p>
-                            First, I'll quickly quote the Conway's Law here:
+                            First, I&rsquo;ll quickly quote the Conway&rsquo;s Law here:
                         </p>
                         <blockquote>
                             Organizations which design systems are constrained to produce designs which are copies of
@@ -201,7 +209,8 @@
                             Meanwhile, another ownership model organizations often find themselves in is where everyone
                             is owning
                             everything, therefore no one is owning anything. This is obviously involuntary. It was kind
-                            of naturally grown in to place until it's too big to be picked apart. Then, everyone starts
+                            of naturally grown in to place until it&rsquo;s too big to be picked apart. Then, everyone
+                            starts
                             to find hacky workarounds to get things done, causing more chaos and inefficiency. Until
                             someone finally steps up to address the elephant in the room, the system remains a mess.
                         </p>
@@ -214,7 +223,8 @@
                         </p>
                         <p>
                             One, adoption is a real challenge. You can come up with a good technical solution, but if
-                            the people involved are not willing or able to embrace it, then congrats, you've just added
+                            the people involved are not willing or able to embrace it, then congrats, you&rsquo;ve just
+                            added
                             to
                             the mess. To achieve this, you kind of need to have a good mandate from management as well
                             as relentless lobbying the stakeholders.
@@ -228,17 +238,163 @@
                         </p>
                         <p>
                             Three, incremental improvement and breaking down the problem into manageable steps are
-                            desired. The problem isn't even engineering complexity, but the upper management's ADHD.
+                            desired. The problem isn&rsquo;t even engineering complexity, but the upper
+                            management&rsquo;s ADHD.
                             When the management changes priority every quarter, it becomes unrealistic to keep steady
                             progress on a big project and expect sustained managerial support.
                         </p>
                         <p>
-                            Usually, people paint a negative light when talking about the Conway's Law. They describe it
+                            Usually, people paint a negative light when talking about the Conway&rsquo;s Law. They
+                            describe it
                             as the unfortunate reality that human organizations have to cope with. However, for me, it
                             is a blessing when I finally cleared the mess a little and restored the ownership model
-                            described in Conway's Law.
+                            described in Conway&rsquo;s Law.
                         </p>
                     </div>
+
+                    <button class="fold-btn" type="button" aria-expanded="false">Read full article ↓</button>
+                </div>
+            </article>
+
+            <!-- Full Post 1 -->
+            <article class="essay" id="post-break-law">
+                <header class="essay-header">
+                    <div class="essay-meta">2026-09-25 · Career</div>
+                    <h2 class="essay-title">How should I break into Law?</h2>
+                </header>
+
+                <div class="essay-grid">
+                    <div class="essay-prose is-collapsed">
+                        <p>
+                            When I was in college, around 2020, one of my friends, who was maybe slightly less oblivious
+                            than I was, told me that there are basically only 4 career options for people without a
+                            trust
+                            fund to actually &ldquo;make&rdquo; it. And they are Medicine, Law, Finance, and
+                            Programming. And I
+                            natually went into programming as it was the path of least resistance: the tech industry was
+                            still having a hiring spree, and tons of my friends got into big tech could provide
+                            necessary guidance for me.
+                        </p>
+                        <p>
+                            Quickly forwarding to 2026, it has been 4 years since ChatGPT&rsquo;s debut in late 2022. I
+                            still believe that there will still be a place for me in the tech industry for, let&rsquo;s
+                            say, at least 5 more years, as I&rsquo;m counting on the AI overhaul of human
+                            organizations to take a while.
+                        </p>
+                        <p>
+                            While I&rsquo;m not fearful for my job in tech imminently, I&rsquo;m wondering what I should
+                            do
+                            after my job&rsquo;s eliminate. How will I be able to deliver impact? And I look back to the
+                            4
+                            career options that was presented to me in college. And if I were given the resources at the
+                            time, I probably would have chosen to pursue a career in Law. I loved political science, and
+                            law is a lens for me to understand the world better.
+                        </p>
+                        <p>
+                            But I&rsquo;m no longer a college student. Spending $180,000 for a J.D. degree for shot at
+                            becoming a first-year associate at big law that pays less than what I make now is not just
+                            financially outrageous for me, but it also requires me to forfeit the career that I have
+                            established so far. Ultimately, I imagine myself in some leadership roles at startups with
+                            my expertise in both engineering and law. So, I would be working with a few constraints
+                            here:
+                        </p>
+                        <blockquote>
+                            · I don&rsquo;t want to quit my day job. <br>
+                            · The goal is to get admitted to the bar, not fancy school titles. <br>
+                            · The less cost the better; the less effort the better.
+                        </blockquote>
+                        <p>
+                            This then became a research and optimization problem. First, to be qualified to a bar in the
+                            U.S., you need a U.S. law degree. In the most part this means the J.D. degree. But I know
+                            from my friends&rsquo; experience that foreign-educated attorneys can be admitted to the bar
+                            if they bridge the education gap with a U.S. LL.M. degree. So, the next step would be to
+                            look
+                            for the admission requirements of LL.M. programs at U.S. law schools. And I found that, most
+                            U.S. law schools offer very generous admission criteria for their LL.M. programs: as long as
+                            you have a first degree in law, regardless of the country you obtained it from, you can be
+                            considered for admission.
+                        </p>
+                        <p>
+                            Great. Now it&rsquo;s reduced to one last problem. Where do I get that first degree in law?
+                            Even though I said that I don&rsquo;t care for fancy school titles, I need to at least get
+                            it from a moderately reputable school to pass LSAC verification. And it would be better if
+                            the degree can be obtained fully remote. Then, a few options caught my eye:
+                        </p>
+                        <p>
+                            First, from China, my home country, the <a
+                                href="https://en.wikipedia.org/wiki/Self-Taught_Higher_Education_Examinations"
+                                target="_blank" rel="noopener noreferrer">Self-Taught Higher Education Examinations</a>.
+                            It offers a variety of majors and after completing a series of in-person exams, you can
+                            apply for a degree from a university that offers the major. In my case, the LL.B. degree from
+                            East China University of Political Science and Law (it&rsquo;s a mouthful) would be my
+                            target. This option is dirt cheap, costing less than 500 USD for the entire degree. But the
+                            drawback is also conspicuous that the exams are in-person. That would mean that I need to
+                            travel frequently back and forth between the U.S. and China, which will be a toil on my
+                            sanity.
+                        </p>
+                        <p>
+                            Second, from the U.K. and Austrailia, there are a few institutions that offer online law
+                            degrees.
+                            For one, the University of London, has a 3-year LL.B. degree for around 7,000 GBP. The
+                            UoL is a great distance learning university, but also, everyone knows that it&rsquo;s a
+                            distance learning university. Austrailian universities such as Deakin University offers a
+                            4-year LL.B degree for around 47,000 AUD. These programs do have the advantage of offering a
+                            common law education. But the price tag and the time investment required are prohibitive.
+                        </p>
+                        <p>
+                            Then, I found the hidden gem, correspondence universities in Japan. There are a handful of
+                            more reputable schools offering distance law degrees. The most prominent is Keio University,
+                            which has proper prestige in Japan. Then there are Hosei, Chuo, Kindai, Nihon, which all are
+                            decent schools. The tuition is right in the low thousands USD. The only thing is, most of
+                            these
+                            schools also require in-person exams, which can be burdensome. But of the more reputable
+                            schools, Kindai offers all exams fully online. And this is it, I&rsquo;m becoming a
+                            Kindaisei (Kindai student).
+                        </p>
+                        <p>
+                            And then I was accepted to Kindai in April 2026. The admission process still required some
+                            paper documents
+                            be mailed to Japan, but such administrative hoops are nothing to an aspiring lawyer, lol.
+                            The shortest allowed time-to-degree is 2 years. If it goes smoothly, I will be able to
+                            apply to U.S. LL.M. programs in late 2027.
+                        </p>
+                        <p>
+                            Alas, just as I thought I had everything in control, I found my calculation miss. California
+                            and Washington State Bars stopped to accept a Japanese LL.B. as &ldquo;first professional
+                            degree in law&rdquo; since 2010, as a J.D. degree is required for taking the Bar exam in
+                            Japan from that year. And as I further dug into it, I found that a group of 7 Japanese
+                            students
+                            appealed to the Washington State Bar Association (WSBA) on their eligibility to be admitted,
+                            and WSBA ruled against them.
+                        </p>
+                        <p>
+                            This was a huge letdown.
+                        </p>
+                        <p>
+                            Regardless, I went on to look for potential remedies. Otherwise I might have to give up the
+                            plan,
+                            and my first-year tuition, altogether. Then I found a good-faith loophole, the Guam Bar
+                            Association. Their rule states that:
+                        </p>
+                        <blockquote>
+                            An applicant must have graduated with a J.D., LL.B., <strong><u>LL.M.</u></strong>, M.C.L.,
+                            or S.J.D degree from a law school within the United States, its territories, or possessions
+                            and which is accredited by the American Bar Association at the time of the applicant&rsquo;s
+                            graduation.
+                        </blockquote>
+                        <p>
+                            This is the exact remedy I was looking for. If I am admitted to Guam Bar, I can then apply
+                            to join the California State Bar by motion. In this way, the education requirements imposed
+                            by CA Bar are circumvented. And after investigating a little bit more about if there are
+                            extra rules from the Guam Bar, I am convinced that I salvaged my plan.
+                        </p>
+                        <p>
+                            Now what&rsquo;s left is execution. If it goes smoothly™, I&rsquo;ll become an attorney in
+                            law in 2030.
+                        </p>
+                    </div>
+
+                    <button class="fold-btn" type="button" aria-expanded="false">Read full article ↓</button>
                 </div>
             </article>
 
@@ -272,6 +428,15 @@ render-manifests --cluster prod-us-east --strict-schema</code></pre>
     </div>
 
     <script>
+        document.querySelectorAll('.fold-btn').forEach((btn) => {
+            btn.addEventListener('click', () => {
+                const prose = btn.previousElementSibling;
+                const collapsed = prose.classList.toggle('is-collapsed');
+                btn.setAttribute('aria-expanded', String(!collapsed));
+                btn.textContent = collapsed ? 'Read full article ↓' : 'Collapse ↑';
+            });
+        });
+
         document.getElementById('email-link').addEventListener('click', function (e) {
             const user = 'kdu.julien';
             const domain = 'gmail.com';
