@@ -266,7 +266,7 @@
             padding-bottom: 2rem;
             border-bottom: 1px solid var(--rule);
             margin-bottom: 2.5rem;
-            max-width: 620px;
+            max-width: 780px;
         }
 
         .dropcap::first-letter {
@@ -486,15 +486,17 @@
             <section class="preface">
                 <p class="dropcap">
                     I build reliable financial distributed systems and manage Kubernetes fleets. I enjoy exploring the
-                    intersections (and unions) of technology, finance, and human systems. I love soccer and play a handful of racket sports for fun.
+                    intersections (and unions) of technology, finance, and human systems. I love soccer and play a
+                    handful of racket sports for fun.
                 </p>
             </section>
+
 
             <!-- Full Post 1 -->
             <article class="essay" id="post-lifecycle-reliability">
                 <header class="essay-header">
                     <div class="essay-meta">2026-12-11 · Engineering</div>
-                    <h2 class="essay-title">A Stab at the Oracle Problem</h2>
+                    <h2 class="essay-title">Taking a Stab at the Oracle Problem</h2>
                 </header>
 
                 <div class="essay-grid">
@@ -546,6 +548,70 @@
                             strategy.
                         </p>
 
+                    </div>
+                </div>
+            </article>
+
+
+            <article class="essay" id="post-k8s-fleet">
+                <header class="essay-header">
+                    <div class="essay-meta">2026-11-18 · Engineering</div>
+                    <h2 class="essay-title">Provisioning Kubernetes Clusters Fast (not really)</h2>
+                </header>
+
+                <div class="essay-grid">
+                    <div class="essay-prose">
+                        <p>
+                            First, I'll quickly quote the Conway's Law here:
+                        </p>
+                        <blockquote>
+                            Organizations which design systems are constrained to produce designs which are copies of
+                            the communication structures of these organizations.
+                        </blockquote>
+                        <p>
+                            How true.
+                        </p>
+                        <p>
+                            Meanwhile, another ownership model organizations often find themselves in is where everyone
+                            is owning
+                            everything, therefore no one is owning anything. This is obviously involuntary. It was kind
+                            of naturally grown in to place until it's too big to be picked apart. Then, everyone starts
+                            to find hacky workarounds to get things done, causing more chaos and inefficiency. Until
+                            someone finally steps up to address the elephant in the room, the system remains a mess.
+                        </p>
+                        <p>
+                            I, unfortunately, have been part of such systems myself, and I can attest to how frustrating
+                            it can be. And I, too, was assigned of the task of picking the mess apart. The task itself
+                            was to reduce the time required for provisioning new Kubernetes clusters. The elephant in
+                            the room was the lack of clear ownership of all the cloud resources involved. Here are some
+                            key takeaways from my experience:
+                        </p>
+                        <p>
+                            One, adoption is a real challenge. You can come up with a good technical solution, but if
+                            the people involved are not willing or able to embrace it, then congrats, you've just added
+                            to
+                            the mess. To achieve this, you kind of need to have a good mandate from management as well
+                            as relentless lobbying the stakeholders.
+                        </p>
+                        <p>
+                            Two, alignment is key. To get everyone onboard, you need to ensure that the goals,
+                            responsibilities, and expectations are <strong>written down</strong> for all stakeholders.
+                            The
+                            painstaking part is, you have to fill in the gaps and basically make it effortless for
+                            everyone else to execute.
+                        </p>
+                        <p>
+                            Three, incremental improvement and breaking down the problem into manageable steps are
+                            desired. The problem isn't even engineering complexity, but the upper management's ADHD.
+                            When the management changes priority every quarter, it becomes unrealistic to keep steady
+                            progress on a big project and expect sustained managerial support.
+                        </p>
+                        <p>
+                            Usually, people paint a negative light when talking about the Conway's Law. They describe it
+                            as the unfortunate reality that human organizations have to cope with. However, for me, it
+                            is a blessing when I finally cleared the mess a little and restored the ownership model
+                            described in Conway's Law. 
+                        </p>
                     </div>
                 </div>
             </article>
