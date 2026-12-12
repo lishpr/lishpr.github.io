@@ -309,7 +309,7 @@ a {
 }
 
 .essay-prose.is-collapsed {
-    max-height: 20rem; /* 大约显示开头 3-4 行，可按需调整 */
+    max-height: 18rem; /* 大约显示开头 3-4 行，可按需调整 */
     overflow: hidden;
 }
 
@@ -330,7 +330,6 @@ a {
     background: none;
     border: none;
     border-bottom: 1px solid var(--rule);
-    padding: 0.25rem 0;
     font-family: var(--font-mono);
     font-size: 0.74rem;
     color: var(--text-muted);
