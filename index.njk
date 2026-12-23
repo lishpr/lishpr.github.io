@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Shori Yu &amp; Record</title>
+
+    <script>
+        (function () {
+            const savedTheme = localStorage.getItem('theme');
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            const theme = savedTheme || (prefersDark ? 'dark' : 'light');
+            document.documentElement.setAttribute('data-theme', theme);
+        })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Serif+SC:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body>
+    <div class="frame">
+        <aside class="sidebar">
+            <div class="sidebar-top-row">
+                <span class="mono-tag">Issue Dec 2026</span>
+                <div class="sidebar-actions">
+                    <a href="resume.pdf" class="book-btn" target="_blank" rel="noopener">
+                        <i class="fa-regular fa-file-pdf"></i> CV
+                    </a>
+                    <button class="book-btn" id="themeToggle" aria-label="Toggle theme">
+                        <i class="fa-solid fa-moon" id="themeIcon"></i>
+                    </button>
+                </div>
+            </div>
+
+            <h1 class="author-name">Shori Yu</h1>
+            <p class="author-sub">Software Engineer</p>
+
+            <div class="sidebar-links">
+                <a href="https://github.com/lishpr" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://www.linkedin.com/in/shoriyu" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="#" id="email-link">Email</a>
+            </div>
+
+            <!-- Industry -->
+            <div class="side-block">
+                <h2 class="side-heading">Industry</h2>
+
+                <div class="side-item">
+                    <img src="images/firms/js.png" alt="Jane Street logo" class="side-logo">
+                    <div class="side-info">
+                        <div class="side-row">
+                            <span class="side-title">Software Engineer</span>
+                            <span class="side-year">2027-Pres</span>
+                        </div>
+                        <div class="side-org">Jane Street · New York, NY</div>
+                    </div>
+                </div>
+
+                <div class="side-item">
+                    <img src="images/firms/rhnew.png" alt="Robinhood logo" class="side-logo">
+                    <div class="side-info">
+                        <div class="side-row">
+                            <span class="side-title">Software Engineer</span>
+                            <span class="side-year">2022-2027</span>
+                        </div>
+                        <div class="side-org">Robinhood · Bellevue, WA</div>
+                    </div>
+                </div>
+
+                <div class="side-item">
+                    <img src="images/firms/tencent.png" alt="Tencent logo" class="side-logo">
+                    <div class="side-info">
+                        <div class="side-row">
+                            <span class="side-title">Software Engineer</span>
+                            <span class="side-year">2021</span>
+                        </div>
+                        <div class="side-org">Tencent · Shenzhen, China</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="side-block">
+                <h2 class="side-heading">Education</h2>
+                <div class="side-item">
+                    <img src="images/uicons/sjtu.png" alt="Shanghai Jiao Tong University logo" class="side-logo">
+                    <div class="side-info">
+                        <div class="side-row">
+                            <span class="side-title">Shanghai Jiao Tong University</span>
+                            <span class="side-year">2032</span>
+                        </div>
+                        <div class="side-org">Ph.D. · Shanghai</div>
+                    </div>
+                </div>
+                <div class="side-item">
+                    <img src="images/uicons/berkeleylaw.jpg" alt="UC Berkeley logo" class="side-logo">
+                    <div class="side-info">
+                        <div class="side-row">
+                            <span class="side-title">UC Berkeley</span>
+                            <span class="side-year">2030</span>
+                        </div>
+                        <div class="side-org">LL.M. · Berkeley, CA</div>
+                    </div>
+                </div>
+                <div class="side-item">
+                    <img src="images/uicons/newucsd.jpg" alt="UC San Diego logo" class="side-logo">
+                    <div class="side-info">
+                        <div class="side-row">
+                            <span class="side-title">UC San Diego</span>
+                            <span class="side-year">2020</span>
+                        </div>
+                        <div class="side-org">M.Sc. · La Jolla, CA</div>
+                    </div>
+                </div>
+
+                <div class="side-item">
+                    <img src="images/uicons/kindai.webp" alt="Kindai University logo" class="side-logo">
+                    <div class="side-info">
+                        <div class="side-row">
+                            <span class="side-title">Kindai University</span>
+                            <span class="side-year">2028</span>
+                        </div>
+                        <div class="side-org">LL.B. · Osaka, Japan</div>
+                    </div>
+                </div>
+                <div class="side-item">
+                    <img src="images/uicons/shusmall.png" alt="Shanghai University logo" class="side-logo">
+                    <div class="side-info">
+                        <div class="side-row">
+                            <span class="side-title">Shanghai University</span>
+                            <span class="side-year">2019</span>
+                        </div>
+                        <div class="side-org">B.Sc. · Shanghai</div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Bar Admissions -->
+            <div class="side-block">
+                <h2 class="side-heading">Bar Admissions</h2>
+                <p><div class="side-org">California, Guam, Washington</div></p>
+            </div>
+
+        </aside>
+
+        <!-- Right Main Stream: Full-Text Writing -->
+        <main class="stream">
+            <section class="preface">
+                <p class="dropcap">
+                    I build reliable financial distributed systems and manage Kubernetes fleets. I enjoy exploring the
+                    intersections (and unions) of technology, finance, and human systems. I love soccer and play a
+                    handful of racket sports for fun.
+                </p>
+            </section>
+
+            {% for post in collections.posts | reverse %}
+            {% if post.data.collapsed === true %}
+                {% set collapsed = true %}
+            {% elif post.data.collapsed === false %}
+                {% set collapsed = false %}
+            {% else %}
+                {% set collapsed = not loop.first %}
+            {% endif %}
+            <article class="essay" id="post-{{ post.fileSlug }}">
+                <header class="essay-header">
+                    <div class="essay-meta">{{ post.date | formatDate }} · {{ post.data.category or "Notes" }}</div>
+                    <h2 class="essay-title">{{ post.data.title }}</h2>
+                </header>
+
+                <div class="essay-grid">
+                    <div class="essay-prose{% if collapsed %} is-collapsed{% endif %}">
+                        {{ post.content | safe }}
+                    </div>
+
+                    <button class="fold-btn" type="button" aria-expanded="{{ not collapsed }}">{{ "Read full article ↓" if collapsed else "Collapse ↑" }}</button>
+                </div>
+            </article>
+            {% endfor %}
+        </main>
+    </div>
+
+    <script>
+        document.querySelectorAll('.fold-btn').forEach((btn) => {
+            btn.addEventListener('click', () => {
+                const prose = btn.previousElementSibling;
+                const collapsed = prose.classList.toggle('is-collapsed');
+                btn.setAttribute('aria-expanded', String(!collapsed));
+                btn.textContent = collapsed ? 'Read full article ↓' : 'Collapse ↑';
+            });
+        });
+
+        document.getElementById('email-link').addEventListener('click', function (e) {
+            const user = 'kdu.julien';
+            const domain = 'gmail.com';
+            window.location.href = `mailto:${user}@${domain}`;
+            e.preventDefault();
+        });
+
+        const toggleBtn = document.getElementById('themeToggle');
+        const icon = document.getElementById('themeIcon');
+        const root = document.documentElement;
+
+        function syncIcon() {
+            const isDark = root.getAttribute('data-theme') === 'dark';
+            icon.className = isDark ? 'fa-solid fa-sun' : 'fa-solid fa-moon';
+        }
+
+        toggleBtn.addEventListener('click', () => {
+            const nextTheme = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+            root.setAttribute('data-theme', nextTheme);
+            localStorage.setItem('theme', nextTheme);
+            syncIcon();
+        });
+
+        window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => {
+            if (!localStorage.getItem('theme')) {
+                root.setAttribute('data-theme', e.matches ? 'dark' : 'light');
+                syncIcon();
+            }
+        });
+
+        syncIcon();
+    </script>
+</body>
+
+</html>

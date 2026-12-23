@@ -1,0 +1,24 @@
+{
+  "name": "aboutme",
+  "version": "1.0.0",
+  "description": "Personal website built with Eleventy",
+  "type": "module",
+  "scripts": {
+    "build": "eleventy",
+    "dev": "eleventy --serve"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lishpr/aboutme.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/lishpr/aboutme/issues"
+  },
+  "homepage": "https://github.com/lishpr/aboutme#readme",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.0.0"
+  }
+}
